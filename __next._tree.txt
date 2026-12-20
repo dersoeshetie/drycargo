@@ -1,0 +1,3 @@
+:HL["/drycargo/_next/static/css/7ad63815a9094194.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"Fu1IK8BCDhlHIipktMwyJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
